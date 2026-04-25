@@ -1,0 +1,30 @@
+body {
+  text-align: center;
+  background: #111;
+  color: white;
+}
+
+video, canvas {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+canvas {
+  z-index: 2;
+}
+
+#result {
+  position: absolute;
+  top: 320px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 40px;
+}
+
+#resetBtn {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
